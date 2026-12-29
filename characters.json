@@ -1679,5 +1679,17 @@
       "position": "middle",
       "attackType": "physical"
     }
+  },
+  {
+    "id": "arel",
+    "name": "아르엘",
+    "aliases": [],
+    "attributes": {
+      "personality": "depressed",
+      "race": "mystic",
+      "role": "tank",
+      "position": "front",
+      "attackType": "physical"
+    }
   }
 ]
